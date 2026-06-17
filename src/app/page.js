@@ -23,7 +23,7 @@ export default function Home() {
       <Navbar />
 
       {/* Main content */}
-      <main id="main-content" style={{ position: 'relative', zIndex: 2 }}>
+      <main id="main-content" style={{ position: 'relative', zIndex: 2, overflowX: 'hidden', width: '100%' }}>
         <Hero />
 
         {/* Divider */}
