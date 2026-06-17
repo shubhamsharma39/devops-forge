@@ -133,8 +133,8 @@
   .links { display: none; }
   .burger { display: flex; }
   .mobile { display: flex; }
-  .actions .btn-primary:not(.burger) { display: none; }
+  .actions :global(.btn-primary) { display: none; }
 }
 @media (max-width: 480px) {
-  .actions .btn-primary { display: none; }
+  .actions :global(.btn-primary) { display: none; }
 }

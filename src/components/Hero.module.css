@@ -63,6 +63,7 @@
 
 .metrics {
   display: flex;
+  flex-wrap: wrap;
   gap: 32px;
   padding-top: 8px;
   border-top: 1px solid rgba(99,179,237,0.1);
